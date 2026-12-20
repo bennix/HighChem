@@ -6,7 +6,7 @@
   "author": "ZHIPING XU <zpxu@fudan.edu.cn>",
   "homepage": "https://github.com/bennix/HighChem",
   "desktopName": "highchem.desktop",
-  "license": "MIT",
+  "license": "SEE LICENSE IN ../LICENSE",
   "scripts": {
     "dev": "electron-vite dev",
     "build": "electron-vite build",
